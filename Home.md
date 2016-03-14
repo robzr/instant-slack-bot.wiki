@@ -1,6 +1,6 @@
-#### Project Goals
+#### Design Goals
 - Make creating a Slack bot as simple as possible
-- Do as much repetitive work behind the scenes as possible
+- Offload as much repetitive work behind the scenes as possible
 - Leave as much of the native Slack API as accessible as possible
 - Maintain consistency with established Ruby API convention
 - Maximize responsiveness via multithreaded queue-based architecture
