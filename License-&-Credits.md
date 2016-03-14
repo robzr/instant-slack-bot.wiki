@@ -1,6 +1,6 @@
 The InstantSlackBot::SlackRTM class is based on [Rémi Delhaye's slack-rtm-api gem](https://github.com/rdlh/slack-rtm-api)
 
-InstantSlackBot is licensed under the [MIT License] (https://en.wikipedia.org/wiki/MIT_License)
+InstantSlackBot is released under the [MIT License] (https://en.wikipedia.org/wiki/MIT_License):
 ```
 The MIT License (MIT)
 
