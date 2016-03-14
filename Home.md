@@ -1,4 +1,4 @@
-# InstantSlackBot
+## InstantSlackBot
 Simple, extensible, multithreaded Slack Bot Ruby API 
 - Lightweight and largely transparent layer on top of Slack APIs
 - Simple, intuitive and familiar Ruby interface
