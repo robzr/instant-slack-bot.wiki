@@ -7,6 +7,7 @@
 
 ####[Architecture](Architecture) is an overview of InstantSlackBot
 
+####[Short Examples](Short-Examples) provides some quick example implementations
 ####Status - Alpha
 InstantSlackBot works, but is undergoing optimization and constant change to the API in order to meet the Design Goals as closely as possible before being versioned, packaged and made into a Gem.
 
