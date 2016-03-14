@@ -6,7 +6,7 @@
 - Maintain consistency with established Ruby API convention
 - Emphasis on responsiveness with (tunable) multithreaded message based approach
 
-####[Architecture](Architecture) provides a brief overview of InstantSlackBot
+####[Architecture](Architecture) is an overview of InstantSlackBot
 
 ####[TODO](TODO) is an ongoing list of functionality to be added/altered
 
