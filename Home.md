@@ -1,4 +1,5 @@
-### Design Goals
+### Project Goals
+- Learning exercise for Ruby and implementing Ruby conventions
 - Make creating a bot as simple as possible
 - Do as much repetitive work behind the scenes as possible
 - Leave as much of the native Slack API accessible as possible
@@ -19,6 +20,6 @@ will usually be a Proc/Lambda or Method.
 * For the most flexibility, inherit the Bot class and override the #conditions and #action methods (see [class-example](https://github.com/robzr/instant-slack-bot/blob/master/examples/class-bot)).
 * Finally, register the Bots with the Master and call **Master#run** to begin operation.
 
+####[TODO](TODO)
 
-
-###[License & Credits](License-&-Credits)
+####[License & Credits](License-&-Credits)
