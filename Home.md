@@ -3,7 +3,7 @@
 - Do as much repetitive work behind the scenes as possible
 - Leave as much of the native Slack API as accessible as possible
 - Maintain consistency with established Ruby API convention
-- Maximise responsiveness via multithreaded queue-based architecture
+- Maximize responsiveness via multithreaded queue-based architecture
 
 ####[Architecture](Architecture) is an overview of InstantSlackBot
 
