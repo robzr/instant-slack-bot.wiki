@@ -1,4 +1,4 @@
-### Make inheritence of Master#options consistent for all Bot#options (ex: :use_api)
+#### Make inheritence of Master#options consistent for all Bot#options (ex: :use_api)
 - This is largely done, and use of options that overlap native Slack API functions is largely removed
 
 ### Standardize/simply access to Slack API for Bots
