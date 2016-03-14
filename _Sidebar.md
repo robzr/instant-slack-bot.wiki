@@ -1,3 +1,0 @@
-Test sidebar
-test
-test
