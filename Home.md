@@ -1,9 +1,9 @@
 #### Project Goals
-- Make creating a bot as simple as possible
+- Make creating a Slack bot as simple as possible
 - Do as much repetitive work behind the scenes as possible
-- Leave as much of the native Slack API accessible as possible
+- Leave as much of the native Slack API as accessible as possible
 - Maintain consistency with established Ruby API convention
-- Emphasis on responsiveness with (tunable) multithreaded message based approach
+- Maximise responsiveness via multithreaded queue-based architecture
 
 ####[Architecture](Architecture) is an overview of InstantSlackBot
 
