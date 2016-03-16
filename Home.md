@@ -4,16 +4,18 @@
 - Maintain consistency with established Ruby API conventions
 - Maximize responsiveness via multithreaded queue-based architecture
 
-####[Architecture](Architecture) is an overview of InstantSlackBot Classes
+#### [Architecture](Architecture) is an overview of InstantSlackBot Classes
 
-####[Short Examples](Short-Examples) provides some quick example implementations (needs work)
+#### [HOWTO](HOWTO) walks through some example Bots
 
-####Status - Alpha
-InstantSlackBot works, and the API is roughly set, but more refinement in order to meet the Design Goals as closely as possible is still in order.
+#### [Short Examples](Short-Examples) details quick example implementations (TODO)
 
-####[TODO](TODO) is an ongoing list of functionality to be added/altered
+#### Status - Alpha
+InstantSlackBot works, and the API is roughly set, but more refinement is needed to meet the Design Goals as closely as possible.
 
-####License & Credits
+#### [TODO](TODO) is an ongoing list of functionality to be added/altered
+
+#### License & Credits
 The InstantSlackBot::SlackRTM class is based on [Rémi Delhaye's slack-rtm-api gem](https://github.com/rdlh/slack-rtm-api)
 
 InstantSlackBot is released under the [MIT License] (https://en.wikipedia.org/wiki/MIT_License):
