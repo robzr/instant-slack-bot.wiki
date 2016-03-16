@@ -5,7 +5,7 @@ A single instance of **InstantSlackBot::Master** is created, which establishes a
 - Launches a new thread each time a Bot evaluates a condition or responds with an action to prevent blocking and to minimize response latency
 
 ### InstantSlackBot::Bot
-One or more instances of **InstantSlackBot::Bot** (or an inherited class) are created for each set of conditions and corresponding action:
+One or more instances of **InstantSlackBot::Bot** (or an inherited class) are created for each set of conditions plus a corresponding action:
 - Registers with an instance of **Master** - multiple Bots can register to a single Master to share connections
 - A Bot instance simply needs one or more *conditions* and one *action*.  When the *conditions* are met, the *action* is taken.
 - When multiple *conditions* are used, they are evaluated using boolean OR logic, however AND logic can be used with the :condition_logic option passed to either a Bot or a Master (which would make it default for all Bots)
