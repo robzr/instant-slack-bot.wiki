@@ -23,7 +23,7 @@ InstantSlackBot can be created and run in as little as one line:
 InstantSlackBot::Master.new(token: token, bots: { conditions: 'hi', action: 'Hello!' }).run
 ```
 
-This example uses a String class condition and action.  Whenever the text 'hi' is matched in a new message that the bot is monitoring, it responds with 'Hello!'.  In practice, String based conditions and actions are not very practical, but it's a nice starting point.
+This example uses a String class condition and action.  Whenever the text 'hi' shows up in a message in a channel that the Bot is monitoring, it responds with 'Hello!'.  In practice, String based conditions and actions are not very practical, but it's a nice starting point.
 
 <img src="https://raw.githubusercontent.com/robzr/instant-slack-bot/master/examples/pics/one_line_slack.png" 
   alt="Example output from one line bot" width=252 height=98>
