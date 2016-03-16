@@ -1,6 +1,6 @@
 ### Requirements
 
+Install dependencies:
 ```bash
-sudo gem install websocket::driver
-sudo gem install slack-ruby
+sudo gem install slack-ruby websocket-driver
 ```
