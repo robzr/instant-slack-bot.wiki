@@ -1,5 +1,5 @@
 ### InstantSlackBot::Master
-A single instance of **InstantSlackBot::Master** is created, which establishes and maintains connections to the Slack Web RPC and RTM APIs, as well as:Z
+A single instance of **InstantSlackBot::Master** is created, which establishes and maintains connections to the Slack Web RPC and RTM APIs, as well as:
 - Receives and routes messages appropriately using queues
 - Is multithreaded with dedicated threads for each API message queue
 - Launches a new thread each time a Bot evaluates a condition or responds with an action to prevent blocking and to minimize response latency
