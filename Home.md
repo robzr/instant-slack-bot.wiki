@@ -4,9 +4,10 @@
 - Maintain consistency with established Ruby API conventions
 - Maximize responsiveness via multithreaded queue-based architecture
 
-####[Architecture](Architecture) is an overview of InstantSlackBot
+####[Architecture](Architecture) is an overview of InstantSlackBot Classes
 
-####[Short Examples](Short-Examples) provides some quick example implementations
+####[Short Examples](Short-Examples) provides some quick example implementations (needs work)
+
 ####Status - Alpha
 InstantSlackBot works, and the API is roughly set, but more refinement in order to meet the Design Goals as closely as possible is still in order.
 
