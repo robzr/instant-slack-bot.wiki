@@ -2,22 +2,19 @@
 - This is largely done, and use of options that overlap native Slack API functions is largely removed
 
 **Standardize/simply access to Slack API for Bots**
-Need to work on this one a bit.  A few options are:
-- Register the master object with the bot when the bot registers with the master (ie: master=(master)), this also allows for creation of @slack = @master.slack shortcut to hook into the Slack API
-- Pass the master object as an argument to each bot hook. May be overly complex.
-- Simply expect the Bot to use the full name of the Master instance. May be the simplest approach.
+Finished but need to document.
+- Bot#master= registers the master with the bot (TBD: unregister when removing a bot from a master)
+- Bot#slack is a shortcut to master.slack, which allows for direct interaction with the Slack Web RPC API.
 
 **Abstract away the dual-API access into an underlying class that can be used by other programs**
-- SlackRTM class has largely been seperated out, with all InstantSlackBot specific functionality removed
-- Slack Web RPC API is already so simple, this may be unnecessary
+- TODO: review and verify that all ISB proprietary stuff is removed from SlackRTM class
 
 **Add AutoLoader class - monitors directory, adds & removes methods based on files**
-- Will monitor, store directory contents in incl. checksums in a hash
-- Upon detecting any file size/date changes, will re-scan for changes in the hash
-- Upon detecting added/removed/different hashes, will unload/load appropriately
+Largely done, being refined.  Now allows for multiple classes per file/module.
+- Monitors directories for file name/existance/mtime changes, responds with loading/unloading of bots.
 
 **Add ResponseCache class - based on identical input, cache with time/hit count/size expire logic**
-- This may or may not be worth the effort, and is not a high priority regardless
+- For a future version (maybe).
 
 **Update API documentation to RDoc standards**
 
