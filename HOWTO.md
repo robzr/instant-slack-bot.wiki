@@ -30,4 +30,4 @@ This example uses a String class condition and action.  Whenever the text 'hi' s
 
 ### Regex Bot
 
-By passing Procs or Methods for conditions and actions, more [sophisticated bots can easily be made](https://github.com/robzr/instant-slack-bot/tree/master/examples).
+By passing Procs/Lambdas or Methods for conditions and actions, or by extending the InstantSlackBot::Bot class, more [sophisticated bots can easily be made](https://github.com/robzr/instant-slack-bot/tree/master/examples).
