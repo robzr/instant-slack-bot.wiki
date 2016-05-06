@@ -20,7 +20,7 @@ export SLACK_TOKEN='xoxb-24719318513-lWRQoiXByWkIDXJ7cLeXXXX'
 
 InstantSlackBot can be created and run in as little as one line:
 ```ruby
-InstantSlackBot::Master.new(token: token, bots: { conditions: 'hi', action: 'Hello!' }).run
+InstantSlackBot::Master.new(bots: { conditions: 'hi', action: 'Hello!' }).run
 ```
 
 This example uses a String class condition and action.  Whenever the text 'hi' shows up in a message in a channel that the Bot is monitoring, it responds with 'Hello!'.  In practice, String based conditions and actions are not very practical, but it's a nice starting point.
