@@ -11,4 +11,4 @@ InstantSlackBot::Master.new(token: token, bots: { conditions: 'hi', action: 'Hel
 By passing Procs or Methods for conditions and actions, more [sophisticated bots can easily be made](https://github.com/robzr/instant-slack-bot/tree/master/examples).
 
 <img src="https://raw.githubusercontent.com/robzr/instant-slack-bot/master/examples/pics/weather_bot_slack.png"
-  alt="Example output from WeatherBot" width=840 height=289>
+  alt="Example output from WeatherBot" width=840>
