@@ -15,4 +15,8 @@ One or more instances of **InstantSlackBot::Bot** (or an inherited class) are cr
 An instance of **InstantSlackBot::AutoLoader** can be used in conjunction with a Master instance, and will monitor a directory for Bot modules to dynamically load and unload.
 - New module files are loaded, removed module files are unloaded, changed module files are unloaded and then loaded.
 
-
+### **InstantSlackBot::Callback**
+An instance of **InstantSlackBot::Callback** can be instantiated and used in a Bot in order to provide URLs and clickback tracking/response.
+- Upon instantiation, a Webrick HTTP server is run in a dedicated background thread.
+- Registering a callback will returns a unique URL that can be posted in a bot message.
+- The callback action can be a string (static webpage) or Lambda which can reply to chat messages, generate dynamic HTML, etc.
