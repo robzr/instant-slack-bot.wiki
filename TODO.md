@@ -9,10 +9,6 @@ Finished but need to document.
 **Abstract away the dual-API access into an underlying class that can be used by other programs**
 - TODO: review and verify that all ISB proprietary stuff is removed from SlackRTM class
 
-**Add AutoLoader class - monitors directory, adds & removes methods based on files**
-Largely done, being refined.  Now allows for multiple classes per file/module.
-- Monitors directories for file name/existance/mtime changes, responds with loading/unloading of bots.
-
 **Add ResponseCache class - based on identical input, cache with time/hit count/size expire logic**
 - For a future version (maybe).
 
