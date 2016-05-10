@@ -6,7 +6,7 @@
 
 #### [Architecture](Architecture) is an overview of InstantSlackBot Classes
 
-#### [HOWTO](HOWTO) walks through the prerequisites and some example Bots
+#### [Example Bots](Example Bots) walks through the prerequisites and some example Bots
 
 #### Status - Alpha
 InstantSlackBot works, and the API is roughly set, but more refinement is needed to meet the Design Goals as closely as possible.
