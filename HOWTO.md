@@ -72,7 +72,9 @@ master << Bob.new
 master.run
 ```
 
-
 ### Other Examples
 
 [See complete examples.](https://github.com/robzr/instant-slack-bot/tree/master/examples).
+
+<img src="https://raw.githubusercontent.com/robzr/instant-slack-bot/master/examples/pics/weather_bot_slack.png"
+  alt="Example output from WeatherBot" width=840>
