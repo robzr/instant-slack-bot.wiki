@@ -1,3 +1,8 @@
+** Redo structure
+- Rename Master to ? Something better
+- Create shared message bus/queue for classes (plugins)
+- Make plugins appear to be options on master
+
 **Make inheritence of Master#options consistent for all Bot#options (ex: :use_api)**
 - This is largely done, and use of options that overlap native Slack API functions is largely removed
 
