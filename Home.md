@@ -1,12 +1,12 @@
-####Design Goals
+#### Design Goals
 - Make creating a Slack bot as simple as possible without sacrificing functionality
 - Leave as much of the native Slack API as accessible as possible
 - Maintain consistency with established Ruby API conventions
 - Maximize responsiveness via multithreaded queue-based architecture
 
-#### [Architecture](Architecture) is an overview of InstantSlackBot Classes
+#### [Overview](Overview) of Classes
 
-#### [Example Bots](Example Bots) walks through the prerequisites and some example Bots
+#### [Examples](Examples) walks through the prerequisites and demos
 
 #### Status - Alpha
 InstantSlackBot works, and the API is roughly set, but more refinement is needed to meet the Design Goals as closely as possible.
