@@ -1,4 +1,4 @@
-** Redo structure
+## Redo structure
 - Rename Master to ? Something better
 - Create shared message bus/queue for classes (plugins)
 - Make plugins appear to be options on master
